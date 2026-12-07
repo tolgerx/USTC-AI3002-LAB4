@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+.conda/
+env/
+
+# Jupyter / IDE / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training outputs, raw logs, and large checkpoints
+runs/
+checkpoints/
+wandb/
+outputs/
+logs/raw/
+submissions/*.zip
+*.zip
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.pkl
+
+# Keep lightweight tracked directories
+!/artifacts/
+!/configs/
+!/results/

@@ -1,0 +1,36 @@
+{
+  "known_maps": [
+    "cramped_room",
+    "coord_ring",
+    "forced_coord",
+    "asymm_advantages",
+    "counter_circuit",
+    "known-open",
+    "known-ring",
+    "known-bottleneck",
+    "known-handoff",
+    "known-multiroom"
+  ],
+  "generated_map_seeds": {
+    "train_seed_range": [0, 999],
+    "dev_val_seeds": {
+      "open": [2001, 2002, 2003],
+      "ring": [2101, 2102, 2103],
+      "bottleneck": [2201, 2202, 2203],
+      "handoff": [2301, 2302, 2303],
+      "multiroom": [2401, 2402, 2403]
+    }
+  },
+  "training_seeds": [0, 1, 2],
+  "eval_episodes_per_condition": 16,
+  "partner_splits": {
+    "train_pool_description": "FCP self-play population checkpoints (early/mid/late across diverse seeds/shaping) + optional distilled greedy:balanced and greedy:delivery.",
+    "heldout_dev_partners": [
+      "greedy:patient",
+      "greedy:balanced",
+      "greedy:delivery",
+      "heldout_rl_seed_99"
+    ],
+    "note": "Explicitly mark in_train: true/false for every partner in the cross-play matrix."
+  }
+}
